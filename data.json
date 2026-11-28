@@ -3,48 +3,25 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-11-28T23:58:01.680291+02:00",
+  "observedAt": "2026-11-29T00:00:01.858008+02:00",
   "statusChangedAt": "2026-11-28T17:12:01.344187+02:00",
-  "publishedAt": "2026-11-28T23:58:01.680291+02:00",
-  "nextTransition": {
-    "status": "off",
-    "at": "2026-11-29T13:00:00+02:00"
-  },
+  "publishedAt": "2026-11-29T00:00:01.858008+02:00",
+  "nextTransition": null,
   "emergencyMode": {
     "state": "normal",
     "type": null,
-    "announcedAt": "2026-11-28T23:44:01.240088+02:00",
-    "stale": true,
+    "announcedAt": "2026-11-28T23:58:01.687617+02:00",
+    "stale": false,
     "source": {
       "label": "ДТЕК • Київські регіональні електромережі",
       "url": "https://www.dtek-krem.com.ua/ua/shutdowns"
     }
   },
   "actualTimeline": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "transitions": [
       {
-        "at": "2026-11-28T00:00:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-11-28T00:59:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-11-28T06:12:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-11-28T11:59:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-11-28T15:04:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-11-28T17:13:00+02:00",
+        "at": "2026-11-29T00:00:00+02:00",
         "status": "on"
       }
     ]
@@ -72,61 +49,8 @@
     }
   ],
   "schedules": {
-    "today": {
-      "date": "2026-11-28",
-      "periods": [
-        {
-          "start": "00:00",
-          "end": "06:00",
-          "status": "on"
-        },
-        {
-          "start": "06:00",
-          "end": "11:30",
-          "status": "off"
-        },
-        {
-          "start": "11:30",
-          "end": "16:00",
-          "status": "on"
-        },
-        {
-          "start": "16:00",
-          "end": "19:30",
-          "status": "off"
-        },
-        {
-          "start": "19:30",
-          "end": "24:00",
-          "status": "on"
-        }
-      ]
-    },
-    "tomorrow": {
-      "date": "2026-11-29",
-      "periods": [
-        {
-          "start": "00:00",
-          "end": "13:00",
-          "status": "on"
-        },
-        {
-          "start": "13:00",
-          "end": "19:00",
-          "status": "off"
-        },
-        {
-          "start": "19:00",
-          "end": "22:30",
-          "status": "on"
-        },
-        {
-          "start": "22:30",
-          "end": "24:00",
-          "status": "off"
-        }
-      ]
-    }
+    "today": null,
+    "tomorrow": null
   },
   "source": {
     "label": "ДТЕК • Київські регіональні електромережі",
