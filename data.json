@@ -3,13 +3,10 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-12-01T23:58:01.800162+02:00",
+  "observedAt": "2026-12-02T00:00:01.980217+02:00",
   "statusChangedAt": "2026-12-01T23:32:01.251345+02:00",
-  "publishedAt": "2026-12-01T23:58:01.800162+02:00",
-  "nextTransition": {
-    "status": "off",
-    "at": "2026-12-02T02:30:00+02:00"
-  },
+  "publishedAt": "2026-12-02T00:00:01.980217+02:00",
+  "nextTransition": null,
   "emergencyMode": {
     "state": "emergency",
     "type": "accident",
@@ -21,34 +18,10 @@
     }
   },
   "actualTimeline": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "transitions": [
       {
-        "at": "2026-12-01T00:00:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-01T06:06:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-01T11:17:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-01T15:42:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-01T20:13:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-01T21:38:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-01T23:33:00+02:00",
+        "at": "2026-12-02T00:00:00+02:00",
         "status": "on"
       }
     ]
@@ -76,76 +49,8 @@
     }
   ],
   "schedules": {
-    "today": {
-      "date": "2026-12-01",
-      "periods": [
-        {
-          "start": "00:00",
-          "end": "00:30",
-          "status": "off"
-        },
-        {
-          "start": "00:30",
-          "end": "06:00",
-          "status": "on"
-        },
-        {
-          "start": "06:00",
-          "end": "11:00",
-          "status": "off"
-        },
-        {
-          "start": "11:00",
-          "end": "15:30",
-          "status": "on"
-        },
-        {
-          "start": "15:30",
-          "end": "20:00",
-          "status": "off"
-        },
-        {
-          "start": "20:00",
-          "end": "24:00",
-          "status": "on"
-        }
-      ]
-    },
-    "tomorrow": {
-      "date": "2026-12-02",
-      "periods": [
-        {
-          "start": "00:00",
-          "end": "02:30",
-          "status": "on"
-        },
-        {
-          "start": "02:30",
-          "end": "06:30",
-          "status": "off"
-        },
-        {
-          "start": "06:30",
-          "end": "14:30",
-          "status": "on"
-        },
-        {
-          "start": "14:30",
-          "end": "21:00",
-          "status": "off"
-        },
-        {
-          "start": "21:00",
-          "end": "23:30",
-          "status": "on"
-        },
-        {
-          "start": "23:30",
-          "end": "24:00",
-          "status": "off"
-        }
-      ]
-    }
+    "today": null,
+    "tomorrow": null
   },
   "source": {
     "label": "ДТЕК • Київські регіональні електромережі",
