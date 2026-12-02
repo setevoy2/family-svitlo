@@ -2,10 +2,10 @@
   "schemaVersion": 6,
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
-  "status": "on",
-  "observedAt": "2026-12-02T03:02:01.776798+02:00",
-  "statusChangedAt": "2026-12-01T23:32:01.251345+02:00",
-  "publishedAt": "2026-12-02T03:02:01.776798+02:00",
+  "status": "off",
+  "observedAt": "2026-12-02T03:04:03.312437+02:00",
+  "statusChangedAt": "2026-12-02T03:02:01.816880+02:00",
+  "publishedAt": "2026-12-02T03:04:03.312437+02:00",
   "nextTransition": {
     "status": "on",
     "at": "2026-12-02T06:30:00+02:00"
@@ -13,7 +13,7 @@
   "emergencyMode": {
     "state": "normal",
     "type": null,
-    "announcedAt": "2026-12-02T03:00:01.605063+02:00",
+    "announcedAt": "2026-12-02T03:02:01.914839+02:00",
     "stale": false,
     "source": {
       "label": "ДТЕК • Київські регіональні електромережі",
@@ -26,16 +26,20 @@
       {
         "at": "2026-12-02T00:00:00+02:00",
         "status": "on"
+      },
+      {
+        "at": "2026-12-02T03:03:00+02:00",
+        "status": "off"
       }
     ]
   },
   "weeklyActual": {
     "from": "2026-11-30T00:00:00+02:00",
-    "baseUntil": "2026-12-01T23:32:01.251345+02:00",
-    "onSeconds": 99240,
-    "offSeconds": 71881,
+    "baseUntil": "2026-12-02T03:02:01.816880+02:00",
+    "onSeconds": 111781,
+    "offSeconds": 71940,
     "unknownSeconds": 0,
-    "currentStatus": "on"
+    "currentStatus": "off"
   },
   "lineVoltages": [
     {
