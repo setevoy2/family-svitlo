@@ -3,9 +3,9 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-12-04T23:58:02.054650+02:00",
+  "observedAt": "2026-12-05T00:00:01.189260+02:00",
   "statusChangedAt": "2026-12-04T21:17:01.429022+02:00",
-  "publishedAt": "2026-12-04T23:58:02.054650+02:00",
+  "publishedAt": "2026-12-05T00:00:01.189260+02:00",
   "nextTransition": null,
   "emergencyMode": {
     "state": "normal",
@@ -18,30 +18,10 @@
     }
   },
   "actualTimeline": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "transitions": [
       {
-        "at": "2026-12-04T00:00:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-04T00:15:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-04T08:10:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-04T11:37:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-04T17:41:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-04T21:18:00+02:00",
+        "at": "2026-12-05T00:00:00+02:00",
         "status": "on"
       }
     ]
@@ -57,53 +37,19 @@
   "lineVoltages": [
     {
       "label": "Лінія 1",
-      "volts": 236,
+      "volts": 232,
       "state": "normal",
       "available": true
     },
     {
       "label": "Лінія 2",
-      "volts": 227,
+      "volts": 224,
       "state": "normal",
       "available": true
     }
   ],
   "schedules": {
-    "today": {
-      "date": "2026-12-04",
-      "periods": [
-        {
-          "start": "00:00",
-          "end": "01:00",
-          "status": "off"
-        },
-        {
-          "start": "01:00",
-          "end": "07:30",
-          "status": "on"
-        },
-        {
-          "start": "07:30",
-          "end": "12:00",
-          "status": "off"
-        },
-        {
-          "start": "12:00",
-          "end": "17:00",
-          "status": "on"
-        },
-        {
-          "start": "17:00",
-          "end": "22:30",
-          "status": "off"
-        },
-        {
-          "start": "22:30",
-          "end": "24:00",
-          "status": "on"
-        }
-      ]
-    },
+    "today": null,
     "tomorrow": null
   },
   "source": {
