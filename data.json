@@ -3,10 +3,13 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-12-11T00:00:41.584176+02:00",
+  "observedAt": "2026-12-11T00:02:41.270177+02:00",
   "statusChangedAt": "2026-12-10T17:42:41.180869+02:00",
-  "publishedAt": "2026-12-11T00:00:41.584176+02:00",
-  "nextTransition": null,
+  "publishedAt": "2026-12-11T00:02:41.270177+02:00",
+  "nextTransition": {
+    "status": "on",
+    "at": "2026-12-11T00:30:00+02:00"
+  },
   "emergencyMode": {
     "state": "unknown",
     "type": null,
@@ -37,19 +40,48 @@
   "lineVoltages": [
     {
       "label": "Лінія 1",
-      "volts": 234,
+      "volts": 236,
       "state": "normal",
       "available": true
     },
     {
       "label": "Лінія 2",
-      "volts": 226,
+      "volts": 228,
       "state": "normal",
       "available": true
     }
   ],
   "schedules": {
-    "today": null,
+    "today": {
+      "date": "2026-12-11",
+      "periods": [
+        {
+          "start": "00:00",
+          "end": "00:30",
+          "status": "off"
+        },
+        {
+          "start": "00:30",
+          "end": "08:30",
+          "status": "on"
+        },
+        {
+          "start": "08:30",
+          "end": "14:30",
+          "status": "off"
+        },
+        {
+          "start": "14:30",
+          "end": "19:00",
+          "status": "on"
+        },
+        {
+          "start": "19:00",
+          "end": "24:00",
+          "status": "off"
+        }
+      ]
+    },
     "tomorrow": null
   },
   "source": {
