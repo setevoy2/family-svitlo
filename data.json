@@ -3,10 +3,13 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-12-11T22:02:41.536416+02:00",
+  "observedAt": "2026-12-11T22:04:41.321588+02:00",
   "statusChangedAt": "2026-12-11T21:46:41.504592+02:00",
-  "publishedAt": "2026-12-11T22:02:41.536416+02:00",
-  "nextTransition": null,
+  "publishedAt": "2026-12-11T22:04:41.321588+02:00",
+  "nextTransition": {
+    "status": "off",
+    "at": "2026-12-12T04:30:00+02:00"
+  },
   "emergencyMode": {
     "state": "normal",
     "type": null,
@@ -53,13 +56,13 @@
   "lineVoltages": [
     {
       "label": "Лінія 1",
-      "volts": 207,
+      "volts": 209,
       "state": "warning",
       "available": true
     },
     {
       "label": "Лінія 2",
-      "volts": 202,
+      "volts": 204,
       "state": "danger",
       "available": true
     }
@@ -100,7 +103,36 @@
         }
       ]
     },
-    "tomorrow": null
+    "tomorrow": {
+      "date": "2026-12-12",
+      "periods": [
+        {
+          "start": "00:00",
+          "end": "04:30",
+          "status": "on"
+        },
+        {
+          "start": "04:30",
+          "end": "08:30",
+          "status": "off"
+        },
+        {
+          "start": "08:30",
+          "end": "14:00",
+          "status": "on"
+        },
+        {
+          "start": "14:00",
+          "end": "19:30",
+          "status": "off"
+        },
+        {
+          "start": "19:30",
+          "end": "24:00",
+          "status": "on"
+        }
+      ]
+    }
   },
   "source": {
     "label": "ДТЕК • Київські регіональні електромережі",
