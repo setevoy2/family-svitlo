@@ -3,9 +3,9 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-12-12T03:06:41.410687+02:00",
+  "observedAt": "2026-12-12T03:08:41.487548+02:00",
   "statusChangedAt": "2026-12-11T21:46:41.504592+02:00",
-  "publishedAt": "2026-12-12T03:06:41.410687+02:00",
+  "publishedAt": "2026-12-12T03:08:41.487548+02:00",
   "nextTransition": {
     "status": "off",
     "at": "2026-12-12T06:00:00+02:00"
@@ -46,7 +46,7 @@
     },
     {
       "label": "Лінія 2",
-      "volts": 226,
+      "volts": 224,
       "state": "normal",
       "available": true
     }
