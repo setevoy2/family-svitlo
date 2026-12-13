@@ -3,9 +3,9 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-12-13T10:34:41.533414+02:00",
+  "observedAt": "2026-12-13T10:40:41.250759+02:00",
   "statusChangedAt": "2026-12-13T05:31:40.814528+02:00",
-  "publishedAt": "2026-12-13T10:34:41.533414+02:00",
+  "publishedAt": "2026-12-13T10:40:41.250759+02:00",
   "nextTransition": {
     "status": "off",
     "at": "2026-12-13T12:00:00+02:00"
@@ -13,8 +13,8 @@
   "emergencyMode": {
     "state": "normal",
     "type": null,
-    "announcedAt": "2026-12-13T10:22:41.455330+02:00",
-    "stale": true,
+    "announcedAt": "2026-12-13T10:38:41.535854+02:00",
+    "stale": false,
     "source": {
       "label": "ДТЕК • Київські регіональні електромережі",
       "url": "https://www.dtek-krem.com.ua/ua/shutdowns"
@@ -54,7 +54,7 @@
     },
     {
       "label": "Лінія 2",
-      "volts": 220,
+      "volts": 219,
       "state": "normal",
       "available": true
     }
