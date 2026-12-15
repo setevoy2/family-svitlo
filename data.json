@@ -2,10 +2,10 @@
   "schemaVersion": 6,
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
-  "status": "on",
-  "observedAt": "2026-12-15T21:04:41.287898+02:00",
-  "statusChangedAt": "2026-12-15T20:51:40.908700+02:00",
-  "publishedAt": "2026-12-15T21:04:41.287898+02:00",
+  "status": "off",
+  "observedAt": "2026-12-15T21:06:41.656600+02:00",
+  "statusChangedAt": "2026-12-15T21:05:40.893435+02:00",
+  "publishedAt": "2026-12-15T21:06:41.656600+02:00",
   "nextTransition": null,
   "emergencyMode": {
     "state": "normal",
@@ -51,29 +51,33 @@
       {
         "at": "2026-12-15T20:52:00+02:00",
         "status": "on"
+      },
+      {
+        "at": "2026-12-15T21:06:00+02:00",
+        "status": "off"
       }
     ]
   },
   "weeklyActual": {
     "from": "2026-12-14T00:00:00+02:00",
-    "baseUntil": "2026-12-15T20:51:40.908700+02:00",
-    "onSeconds": 94260,
-    "offSeconds": 67180,
+    "baseUntil": "2026-12-15T21:05:40.893435+02:00",
+    "onSeconds": 95080,
+    "offSeconds": 67200,
     "unknownSeconds": 60,
-    "currentStatus": "on"
+    "currentStatus": "off"
   },
   "lineVoltages": [
     {
       "label": "Лінія 1",
-      "volts": 211,
-      "state": "warning",
-      "available": true
+      "volts": null,
+      "state": "absent",
+      "available": false
     },
     {
       "label": "Лінія 2",
-      "volts": 199,
-      "state": "danger",
-      "available": true
+      "volts": null,
+      "state": "absent",
+      "available": false
     }
   ],
   "schedules": {
