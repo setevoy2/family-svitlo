@@ -3,9 +3,9 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-12-15T02:22:41.286532+02:00",
+  "observedAt": "2026-12-15T02:24:41.408455+02:00",
   "statusChangedAt": "2026-12-15T01:47:40.833203+02:00",
-  "publishedAt": "2026-12-15T02:22:41.286532+02:00",
+  "publishedAt": "2026-12-15T02:24:41.408455+02:00",
   "nextTransition": {
     "status": "off",
     "at": "2026-12-15T08:00:00+02:00"
@@ -71,16 +71,6 @@
         },
         {
           "start": "08:00",
-          "end": "10:30",
-          "status": "off"
-        },
-        {
-          "start": "10:30",
-          "end": "12:00",
-          "status": "on"
-        },
-        {
-          "start": "12:00",
           "end": "13:00",
           "status": "off"
         },
@@ -91,11 +81,11 @@
         },
         {
           "start": "16:00",
-          "end": "22:00",
+          "end": "21:00",
           "status": "off"
         },
         {
-          "start": "22:00",
+          "start": "21:00",
           "end": "24:00",
           "status": "on"
         }
