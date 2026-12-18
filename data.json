@@ -2,18 +2,18 @@
   "schemaVersion": 6,
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
-  "status": "on",
-  "observedAt": "2026-12-17T17:56:11.740084+02:00",
-  "statusChangedAt": "2026-12-17T17:51:11.253604+02:00",
-  "publishedAt": "2026-12-17T17:56:11.740084+02:00",
+  "status": "off",
+  "observedAt": "2026-12-18T07:49:51.907867+02:00",
+  "statusChangedAt": "2026-12-18T07:35:56.231417+02:00",
+  "publishedAt": "2026-12-18T07:49:51.907867+02:00",
   "nextTransition": {
-    "status": "off",
-    "at": "2026-12-17T20:00:00+02:00"
+    "status": "on",
+    "at": "2026-12-18T14:30:00+02:00"
   },
   "emergencyMode": {
-    "state": "emergency",
-    "type": "accident",
-    "announcedAt": "2026-12-17T17:54:12.078446+02:00",
+    "state": "normal",
+    "type": null,
+    "announcedAt": "2026-12-18T07:48:57.096544+02:00",
     "stale": false,
     "source": {
       "label": "ДТЕК • Київські регіональні електромережі",
@@ -21,37 +21,25 @@
     }
   },
   "actualTimeline": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "transitions": [
       {
-        "at": "2026-12-17T00:00:00+02:00",
+        "at": "2026-12-18T00:00:00+02:00",
         "status": "on"
       },
       {
-        "at": "2026-12-17T04:24:00+02:00",
+        "at": "2026-12-18T07:37:00+02:00",
         "status": "off"
-      },
-      {
-        "at": "2026-12-17T04:26:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-17T10:11:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-17T17:52:00+02:00",
-        "status": "on"
       }
     ]
   },
   "weeklyActual": {
     "from": "2026-12-14T00:00:00+02:00",
-    "baseUntil": "2026-12-17T17:51:11.253604+02:00",
-    "onSeconds": 179100,
-    "offSeconds": 144191,
-    "unknownSeconds": 180,
-    "currentStatus": "on"
+    "baseUntil": "2026-12-18T07:35:56.231417+02:00",
+    "onSeconds": 224396,
+    "offSeconds": 147180,
+    "unknownSeconds": 1380,
+    "currentStatus": "off"
   },
   "lineVoltages": [
     {
@@ -69,32 +57,32 @@
   ],
   "schedules": {
     "today": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "periods": [
         {
           "start": "00:00",
-          "end": "02:30",
-          "status": "off"
-        },
-        {
-          "start": "02:30",
-          "end": "10:00",
+          "end": "07:30",
           "status": "on"
         },
         {
-          "start": "10:00",
-          "end": "17:00",
+          "start": "07:30",
+          "end": "14:30",
           "status": "off"
         },
         {
-          "start": "17:00",
-          "end": "20:00",
+          "start": "14:30",
+          "end": "17:30",
           "status": "on"
         },
         {
-          "start": "20:00",
+          "start": "17:30",
+          "end": "22:30",
+          "status": "off"
+        },
+        {
+          "start": "22:30",
           "end": "24:00",
-          "status": "off"
+          "status": "on"
         }
       ]
     },
