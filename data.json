@@ -3,13 +3,10 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-12-23T23:56:56.799548+02:00",
+  "observedAt": "2026-12-24T00:00:56.748803+02:00",
   "statusChangedAt": "2026-12-23T18:38:56.660656+02:00",
-  "publishedAt": "2026-12-23T23:56:56.799548+02:00",
-  "nextTransition": {
-    "status": "off",
-    "at": "2026-12-24T00:00:00+02:00"
-  },
+  "publishedAt": "2026-12-24T00:00:56.748803+02:00",
+  "nextTransition": null,
   "emergencyMode": {
     "state": "normal",
     "type": null,
@@ -21,18 +18,10 @@
     }
   },
   "actualTimeline": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "transitions": [
       {
-        "at": "2026-12-23T00:00:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-23T14:43:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-23T18:40:00+02:00",
+        "at": "2026-12-24T00:00:00+02:00",
         "status": "on"
       }
     ]
@@ -60,51 +49,8 @@
     }
   ],
   "schedules": {
-    "today": {
-      "date": "2026-12-23",
-      "periods": [
-        {
-          "start": "00:00",
-          "end": "14:30",
-          "status": "on"
-        },
-        {
-          "start": "14:30",
-          "end": "21:00",
-          "status": "off"
-        },
-        {
-          "start": "21:00",
-          "end": "24:00",
-          "status": "on"
-        }
-      ]
-    },
-    "tomorrow": {
-      "date": "2026-12-24",
-      "periods": [
-        {
-          "start": "00:00",
-          "end": "04:00",
-          "status": "off"
-        },
-        {
-          "start": "04:00",
-          "end": "11:30",
-          "status": "on"
-        },
-        {
-          "start": "11:30",
-          "end": "18:00",
-          "status": "off"
-        },
-        {
-          "start": "18:00",
-          "end": "24:00",
-          "status": "on"
-        }
-      ]
-    }
+    "today": null,
+    "tomorrow": null
   },
   "source": {
     "label": "ДТЕК • Київські регіональні електромережі",
