@@ -2,10 +2,10 @@
   "schemaVersion": 6,
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
-  "status": "on",
-  "observedAt": "2026-12-24T22:02:56.978436+02:00",
-  "statusChangedAt": "2026-12-24T19:50:56.548103+02:00",
-  "publishedAt": "2026-12-24T22:02:56.978436+02:00",
+  "status": "off",
+  "observedAt": "2026-12-24T22:08:56.813588+02:00",
+  "statusChangedAt": "2026-12-24T22:06:56.999683+02:00",
+  "publishedAt": "2026-12-24T22:08:56.813588+02:00",
   "nextTransition": {
     "status": "on",
     "at": "2026-12-25T00:00:00+02:00"
@@ -13,8 +13,8 @@
   "emergencyMode": {
     "state": "normal",
     "type": null,
-    "announcedAt": "2026-12-24T22:00:57.004479+02:00",
-    "stale": false,
+    "announcedAt": "2026-12-24T22:02:57.207553+02:00",
+    "stale": true,
     "source": {
       "label": "ДТЕК • Київські регіональні електромережі",
       "url": "https://www.dtek-krem.com.ua/ua/shutdowns"
@@ -34,29 +34,33 @@
       {
         "at": "2026-12-24T19:52:00+02:00",
         "status": "on"
+      },
+      {
+        "at": "2026-12-24T22:08:00+02:00",
+        "status": "off"
       }
     ]
   },
   "weeklyActual": {
     "from": "2026-12-21T00:00:00+02:00",
-    "baseUntil": "2026-12-24T19:50:56.548103+02:00",
-    "onSeconds": 237540,
-    "offSeconds": 90896,
-    "unknownSeconds": 2220,
-    "currentStatus": "on"
+    "baseUntil": "2026-12-24T22:06:56.999683+02:00",
+    "onSeconds": 245516,
+    "offSeconds": 90960,
+    "unknownSeconds": 2340,
+    "currentStatus": "off"
   },
   "lineVoltages": [
     {
       "label": "Лінія 1",
-      "volts": 230,
-      "state": "normal",
-      "available": true
+      "volts": null,
+      "state": "unavailable",
+      "available": false
     },
     {
       "label": "Лінія 2",
-      "volts": 214,
-      "state": "warning",
-      "available": true
+      "volts": null,
+      "state": "unavailable",
+      "available": false
     }
   ],
   "schedules": {
