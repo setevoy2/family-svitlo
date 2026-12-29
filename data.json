@@ -3,21 +3,21 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "off",
-  "observedAt": "2026-12-29T18:46:56.583880+02:00",
+  "observedAt": "2026-12-29T18:58:57.255389+02:00",
   "statusChangedAt": "2026-12-29T16:49:56.118520+02:00",
-  "publishedAt": "2026-12-29T18:46:56.583880+02:00",
+  "publishedAt": "2026-12-29T18:58:57.255389+02:00",
   "nextTransition": {
     "status": "on",
     "at": "2026-12-30T00:00:00+02:00"
   },
   "emergencyMode": {
-    "state": "normal",
-    "type": null,
-    "announcedAt": "2026-12-29T18:24:57.047204+02:00",
+    "state": "emergency",
+    "type": "emergency",
+    "announcedAt": "2026-12-29T15:24:36+00:00",
     "stale": true,
     "source": {
-      "label": "ДТЕК • Київські регіональні електромережі",
-      "url": "https://www.dtek-krem.com.ua/ua/shutdowns"
+      "label": "єСвітло • Київська область",
+      "url": "https://t.me/esvitlo_kyiv_oblast/10111"
     }
   },
   "actualTimeline": {
