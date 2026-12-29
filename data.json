@@ -3,17 +3,14 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "on",
-  "observedAt": "2026-12-29T23:58:56.826350+02:00",
+  "observedAt": "2026-12-30T00:00:56.778832+02:00",
   "statusChangedAt": "2026-12-29T23:19:56.162937+02:00",
-  "publishedAt": "2026-12-29T23:58:56.826350+02:00",
-  "nextTransition": {
-    "status": "on",
-    "at": "2026-12-30T00:00:00+02:00"
-  },
+  "publishedAt": "2026-12-30T00:00:56.778832+02:00",
+  "nextTransition": null,
   "emergencyMode": {
     "state": "normal",
     "type": null,
-    "announcedAt": "2026-12-29T23:56:56.970426+02:00",
+    "announcedAt": "2026-12-29T23:58:56.830345+02:00",
     "stale": false,
     "source": {
       "label": "ДТЕК • Київські регіональні електромережі",
@@ -21,42 +18,10 @@
     }
   },
   "actualTimeline": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "transitions": [
       {
-        "at": "2026-12-29T00:00:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-29T05:46:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-29T15:36:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-29T15:49:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-29T16:40:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-29T16:51:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-29T23:05:00+02:00",
-        "status": "on"
-      },
-      {
-        "at": "2026-12-29T23:14:00+02:00",
-        "status": "off"
-      },
-      {
-        "at": "2026-12-29T23:21:00+02:00",
+        "at": "2026-12-30T00:00:00+02:00",
         "status": "on"
       }
     ]
@@ -84,36 +49,7 @@
     }
   ],
   "schedules": {
-    "today": {
-      "date": "2026-12-29",
-      "periods": [
-        {
-          "start": "00:00",
-          "end": "03:00",
-          "status": "off"
-        },
-        {
-          "start": "03:00",
-          "end": "06:00",
-          "status": "on"
-        },
-        {
-          "start": "06:00",
-          "end": "15:30",
-          "status": "off"
-        },
-        {
-          "start": "15:30",
-          "end": "16:30",
-          "status": "on"
-        },
-        {
-          "start": "16:30",
-          "end": "24:00",
-          "status": "off"
-        }
-      ]
-    },
+    "today": null,
     "tomorrow": null
   },
   "source": {
