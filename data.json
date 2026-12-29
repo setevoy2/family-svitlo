@@ -2,22 +2,22 @@
   "schemaVersion": 6,
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
-  "status": "off",
-  "observedAt": "2026-12-29T22:22:56.808067+02:00",
-  "statusChangedAt": "2026-12-29T16:49:56.118520+02:00",
-  "publishedAt": "2026-12-29T22:22:56.808067+02:00",
+  "status": "on",
+  "observedAt": "2026-12-29T23:04:56.732222+02:00",
+  "statusChangedAt": "2026-12-29T23:03:56.112852+02:00",
+  "publishedAt": "2026-12-29T23:04:56.732222+02:00",
   "nextTransition": {
     "status": "on",
     "at": "2026-12-30T00:00:00+02:00"
   },
   "emergencyMode": {
-    "state": "normal",
-    "type": null,
-    "announcedAt": "2026-12-29T22:20:56.735040+02:00",
-    "stale": false,
+    "state": "emergency",
+    "type": "emergency",
+    "announcedAt": "2026-12-29T18:56:57+00:00",
+    "stale": true,
     "source": {
-      "label": "ДТЕК • Київські регіональні електромережі",
-      "url": "https://www.dtek-krem.com.ua/ua/shutdowns"
+      "label": "єСвітло • Київська область",
+      "url": "https://t.me/esvitlo_kyiv_oblast/10118"
     }
   },
   "actualTimeline": {
@@ -51,11 +51,11 @@
   },
   "weeklyActual": {
     "from": "2026-12-28T00:00:00+02:00",
-    "baseUntil": "2026-12-29T16:49:56.118520+02:00",
-    "onSeconds": 73796,
-    "offSeconds": 72540,
-    "unknownSeconds": 660,
-    "currentStatus": "off"
+    "baseUntil": "2026-12-29T23:03:56.112852+02:00",
+    "onSeconds": 73860,
+    "offSeconds": 94796,
+    "unknownSeconds": 780,
+    "currentStatus": "on"
   },
   "lineVoltages": [
     {
