@@ -2,10 +2,10 @@
   "schemaVersion": 6,
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
-  "status": "off",
-  "observedAt": "2026-12-29T22:58:57.002065+02:00",
-  "statusChangedAt": "2026-12-29T16:49:56.118520+02:00",
-  "publishedAt": "2026-12-29T22:58:57.002065+02:00",
+  "status": "on",
+  "observedAt": "2026-12-29T23:04:56.732222+02:00",
+  "statusChangedAt": "2026-12-29T23:03:56.112852+02:00",
+  "publishedAt": "2026-12-29T23:04:56.732222+02:00",
   "nextTransition": {
     "status": "on",
     "at": "2026-12-30T00:00:00+02:00"
@@ -51,11 +51,11 @@
   },
   "weeklyActual": {
     "from": "2026-12-28T00:00:00+02:00",
-    "baseUntil": "2026-12-29T16:49:56.118520+02:00",
-    "onSeconds": 73796,
-    "offSeconds": 72540,
-    "unknownSeconds": 660,
-    "currentStatus": "off"
+    "baseUntil": "2026-12-29T23:03:56.112852+02:00",
+    "onSeconds": 73860,
+    "offSeconds": 94796,
+    "unknownSeconds": 780,
+    "currentStatus": "on"
   },
   "lineVoltages": [
     {
