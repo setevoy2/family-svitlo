@@ -3,9 +3,9 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "off",
-  "observedAt": "2026-12-30T12:26:57.464702+02:00",
+  "observedAt": "2026-12-30T12:28:57.126351+02:00",
   "statusChangedAt": "2026-12-30T03:42:57.131928+02:00",
-  "publishedAt": "2026-12-30T12:26:57.464702+02:00",
+  "publishedAt": "2026-12-30T12:28:57.126351+02:00",
   "nextTransition": {
     "status": "on",
     "at": "2026-12-30T12:30:00+02:00"
@@ -13,7 +13,7 @@
   "emergencyMode": {
     "state": "normal",
     "type": null,
-    "announcedAt": "2026-12-30T12:24:56.696887+02:00",
+    "announcedAt": "2026-12-30T12:26:57.288920+02:00",
     "stale": false,
     "source": {
       "label": "ДТЕК • Київські регіональні електромережі",
@@ -45,14 +45,14 @@
     {
       "label": "Лінія 1",
       "volts": null,
-      "state": "unavailable",
+      "state": "absent",
       "available": false
     },
     {
       "label": "Лінія 2",
-      "volts": null,
-      "state": "unavailable",
-      "available": false
+      "volts": 214,
+      "state": "warning",
+      "available": true
     }
   ],
   "schedules": {
