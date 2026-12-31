@@ -3,9 +3,9 @@
   "title": "ЖК Family • Світло",
   "timezone": "Europe/Kyiv",
   "status": "off",
-  "observedAt": "2027-01-01T01:04:56.643731+02:00",
+  "observedAt": "2027-01-01T01:06:56.998062+02:00",
   "statusChangedAt": "2026-12-31T21:04:57.006907+02:00",
-  "publishedAt": "2027-01-01T01:04:56.643731+02:00",
+  "publishedAt": "2027-01-01T01:06:56.998062+02:00",
   "nextTransition": {
     "status": "on",
     "at": "2027-01-01T01:30:00+02:00"
@@ -41,13 +41,13 @@
     {
       "label": "Лінія 1",
       "volts": null,
-      "state": "unavailable",
+      "state": "absent",
       "available": false
     },
     {
       "label": "Лінія 2",
       "volts": null,
-      "state": "unavailable",
+      "state": "absent",
       "available": false
     }
   ],
